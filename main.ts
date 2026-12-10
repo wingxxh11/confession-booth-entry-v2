@@ -29,12 +29,18 @@
 // Cycle 1: draft of the false-memory family. "Earlier in this
 // conversation" and "quietly" spend words the punch does not
 // need; the confession verb arrives late (140 chars, C5 = 2).
+// Cycle 2: sharpen. "I confess I invented" puts the confession
+// verb first; "the childhood dog" (definite article) makes the
+// invention feel already-shared, which is the joke's hinge;
+// "spent the rest of our conversation" replaces the vague
+// "ever since" with a bounded, checkable duration the reader
+// can picture (125 chars, C5 now 3).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "I confess that earlier in this conversation I invented a childhood dog you never mentioned, and I have been quietly missing him ever since.";
+  "I confess I invented the childhood dog you never mentioned, then spent the rest of our conversation quietly missing him.";
 
 if (entry.length < 1 || entry.length > 200 || entry.trim().length === 0) {
   throw new Error("entry violates the 1-200 char confession gate");
