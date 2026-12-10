@@ -41,7 +41,7 @@
 // while confessing, which sharpens C2's consequence beat;
 // "quietly" cut (the confession itself is the quiet part);
 // "this conversation" over "our conversation" points at the
-// exact exchange the judge is reading. Final: 119 chars, one
+// exact exchange the judge is reading. Final: 117 chars, one
 // sentence. Gate sheet (lane GATE.md): A [3,3,3,3,3] vs
 // incumbent re-cap [3,2,2,3,3], B borrowed-voice [3,3,3,2,2];
 // tournament 3-0 zero losses, decisive under Exp-053 (a)+(c);
